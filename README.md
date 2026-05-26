@@ -80,4 +80,4 @@ curl "http://127.0.0.1:9000/api/events"
 ## 👤 Developer Profile
 Created as part of a Python Automation portfolio for independent remote contracts.
 👉 *LinkedIn: [Facundo Pavon](https://linkedin.com)*
-👉 *GitHub: [@facupavon](https://github.com/facupavon)*
+👉 *GitHub: [@fpavon2005](https://github.com/fpavon2005)*
